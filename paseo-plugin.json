@@ -1,0 +1,15 @@
+{
+  "id": "mcp-hub",
+  "name": "MCP Hub",
+  "description": "Manage external MCP servers once on your Paseo daemon and inject them across every provider with per-provider, per-workspace, and per-session controls.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.4"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "MCP Hub",
+      "description": "在 Paseo daemon 统一管理外部 MCP 服务，按 Provider、工作区与单会话灵活开关并自动注入到所有兼容 Provider。"
+    }
+  }
+}
